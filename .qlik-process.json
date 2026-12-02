@@ -1,0 +1,11 @@
+{
+  "automation_ref": "feature/qlik-process-v4",
+  "files": {
+    ".claude/qlik-conventions.md": "04f79c22445ec7fc5f448dbc9a754d9b12ea1c583289f3bad92c63a582ef5da4",
+    ".github/pull_request_template.md": "a0a01adc119bc1a9aee9d551a923b864a1ef8ac5c8aa1c20c558ff9af51bd70d",
+    ".github/workflows/qlik-qa-published.yml": "9a6a9fa3206ad25eb35332e05e83c5d097f5670524c281db73846ef067457818",
+    ".github/workflows/qlik-release.yml": "318c97d0186be8e29309a108901d4b1e353fe5c45f6a1b19f3f5e0bd336dec90",
+    ".github/workflows/qlik-stamp-hotfix.yml": "892f53cd2f7378e620332ea65ca8f242c1b953e2926f1b65673364029b3ddc53",
+    ".github/workflows/qlik-stamp.yml": "d3a56e2a84d29bd32ce3bc3abafa70524a7e77ad897c74ed016a119dfd0fddb1"
+  }
+}
