@@ -31,11 +31,11 @@ permissions:
 
 jobs:
   register:
-    uses: bitmetric-bv/qlik-git-automation/.github/workflows/qa.yml@feature/qlik-process-v4
+    uses: bitmetric-bv/qlik-git-automation/.github/workflows/qa.yml@main
     with:
       tag: ${{ inputs.tag }}
       result: ${{ inputs.result }}
       rollback: ${{ inputs.rollback }}
       allow_older: ${{ inputs.allow_older }}
       automation_repo: bitmetric-bv/qlik-git-automation
-      automation_ref: feature/qlik-process-v4
+      automation_ref: main
