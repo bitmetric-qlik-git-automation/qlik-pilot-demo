@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   stamp:
-    uses: bitmetric-bv/qlik-git-automation/.github/workflows/stamp-feature.yml@feature/qlik-process-v4
+    uses: bitmetric-bv/qlik-git-automation/.github/workflows/stamp-feature.yml@main
     with:
       automation_repo: bitmetric-bv/qlik-git-automation
-      automation_ref: feature/qlik-process-v4
+      automation_ref: main
